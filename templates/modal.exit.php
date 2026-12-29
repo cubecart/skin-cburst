@@ -35,8 +35,8 @@
 							<input type="hidden" name="force_unsubscribe" id="force_unsubscribe_exit" value="0">
 						</div>
 										
-						<div class="hide" id="newsletter_recaptcha">
-							{include file='templates/content.recaptcha.php' ga_fid="newsletter_exit"}
+						<div id="newsletter_recaptcha">
+							{include file='templates/content.recaptcha.php' ga_fid="newsletter_exit" defer=true}
 						</div>
 					</form>
 					<div class="hide" id="validate_email_exit">{$LANG.common.error_email_invalid}</div>
@@ -64,6 +64,7 @@
          if (!from || from.nodeName == "HTML") {
                if(!$.cookie('newsletter_exit')) {
                   $('#newsletter_exit').modal('show');
+                  if (window.ccCaptchaLoad) { ccCaptchaLoad(document.getElementById('newsletter_exit')); }
                   $.cookie('newsletter_exit', true, { expires: 30, path: '/' });
                }
          }

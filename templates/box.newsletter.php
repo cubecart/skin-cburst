@@ -35,7 +35,7 @@
 						<input name="subscribe" id="newsletter_email" class="form-control" type="text" maxlength="250" title="{$LANG.newsletter.subscribe}" placeholder="{$LANG.common.eg} joe@example.com"/>
 					</p>
 					<div id="newsletter_recaptcha" style="margin-bottom:5px;">
-						{include file='templates/content.recaptcha.php' ga_fid="Newsletter"}
+						{include file='templates/content.recaptcha.php' ga_fid="Newsletter" defer=true}
 					</div>
 					<br>
 					<input type="submit" class="btn btn-default btn-block postfix g-recaptcha" id="subscribe_button" value="{$LANG.newsletter.subscribe}">

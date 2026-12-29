@@ -1,7 +1,7 @@
-{if $RECAPTCHA}
-	<script src="https://www.google.com/recaptcha/api.js?onload=reCaptchaCallback&render=explicit" async defer></script>
-{/if}
+{* Google's script is for invisible reCAPTCHA only. It used to be printed for every captcha type, on
+   every page, hCaptcha and Turnstile included (cubecart/v6#4798). *}
 {if $RECAPTCHA=='3'}
+	<script src="https://www.google.com/recaptcha/api.js?onload=reCaptchaCallback&render=explicit" async defer></script>
 	<script>
 	var reCaptchaCallback = function() {
 			$(".g-recaptcha" ).each(function() {
