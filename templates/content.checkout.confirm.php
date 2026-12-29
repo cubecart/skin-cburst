@@ -348,7 +348,7 @@
 	</div>
 	
 	<br>
-		{include file='templates/content.recaptcha.php'}
+		{include file='templates/content.recaptcha.php' ga_fid='checkout'}
 	
 {/if}
 

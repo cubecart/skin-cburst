@@ -61,7 +61,7 @@
 				<dd><textarea name="contact[enquiry]" id="contact_enquiry" class="form-control" rows="7" placeholder="{$LANG.common.enquiry} {$LANG.form.required}" required>{$MESSAGE.enquiry}</textarea></dd>
 			</dl>
 			
-			{include file='templates/content.recaptcha.php'}
+			{include file='templates/content.recaptcha.php' ga_fid='contact'}
 					
 			<br>
 					

@@ -139,7 +139,7 @@
 								</div>
 							{/if}
 								
-							{include file='templates/content.recaptcha.php'}
+							{include file='templates/content.recaptcha.php' ga_fid='reviews'}
 							
 							<hr>
 				

@@ -63,7 +63,7 @@
 	
 	<div class="row">
 		<dl class="col-xs-12">
-			{include file='templates/content.recaptcha.php'}
+			{include file='templates/content.recaptcha.php' ga_fid='register'}
 		</dl>
 	</div>
 	
